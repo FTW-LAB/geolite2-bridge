@@ -1,0 +1,16 @@
+{
+  "name": "@securist/geolite2-bridge",
+  "version": "0.1.0",
+  "description": "MaxMind GeoLite2 city/ASN helpers \u2014 not household GeoIP",
+  "type": "module",
+  "license": "MIT",
+  "repository": "https://github.com/Securist-InfoSec/geolite2-bridge",
+  "homepage": "https://secur.ist/tools",
+  "scripts": {
+    "test": "node -e \"console.log('ok', require('./package.json').name)\""
+  },
+  "keywords": [
+    "securist",
+    "infosec"
+  ]
+}
